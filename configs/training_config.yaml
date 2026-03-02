@@ -1,0 +1,25 @@
+model:
+  hidden_dims: [64, 32]
+  dropout: 0.2
+  num_classes: 5
+
+training:
+  epochs: 50
+  batch_size: 64
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  val_split: 0.2
+
+data:
+  input_features:
+    - temperature
+    - humidity
+    - dewpoint_depression
+    - wind_speed
+    - pressure
+  categories:
+    - Clear
+    - Haze
+    - Fog
+    - Heavy_Fog
+    - Whiteout

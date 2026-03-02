@@ -1,0 +1,13 @@
+build/
+*.o
+*.out
+__pycache__/
+*.pyc
+.venv/
+data/*.csv
+*.onnx
+*.pt
+*.pth
+reports/*.json
+.DS_Store
+cmake-build-*/
